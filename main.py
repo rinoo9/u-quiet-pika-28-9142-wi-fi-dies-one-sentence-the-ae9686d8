@@ -1,20 +1,18 @@
 import os
+from pathlib import Path
 
 ENTRY = (
-    "When the Wi-Fi dies, I declare a household emergency, ration my "
-    "last 9% phone battery like wartime bread, and make my brother read "
-    "the router manual aloud in a funeral voice until the blinking red "
-    "light rises from the dead and apologises."
+    "When our Wi-Fi died at 8:47, Dad restarted the router three times, "
+    "Mom blamed my $40 game download, and Grandma finally confessed her "
+    "'two-minute weather check' had quietly spent $63 and two hours on bingo in the kitchen all along."
 )
 
 
 def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    path = os.path.join(out_dir, "entry.txt")
-    with open(path, "w", encoding="utf-8") as fh:
-        fh.write(ENTRY)
-    os.chmod(path, 0o644)
+    folder = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
+    folder.mkdir(parents=True, exist_ok=True)
+    target = folder / "entry.txt"
+    target.write_text(ENTRY + "\n", encoding="utf-8")
     print(ENTRY)
 
 
