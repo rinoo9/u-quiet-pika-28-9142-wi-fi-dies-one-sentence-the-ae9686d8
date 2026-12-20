@@ -1,9 +1,10 @@
 import os
 
 ENTRY = (
-    "If the Wi-Fi dies for good, Mum is the backup internet: we shout "
-    "questions through the kitchen door, she answers from memory, wrong "
-    "9 times out of 10 but fast, confident, and holding soup."
+    "When the Wi-Fi dies, I declare a household emergency, ration my "
+    "last 9% phone battery like wartime bread, and make my brother read "
+    "the router manual aloud in a funeral voice until the blinking red "
+    "light rises from the dead and apologises."
 )
 
 
@@ -12,7 +13,7 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
     with open(path, "w", encoding="utf-8") as fh:
-        fh.write(ENTRY + "\n")
+        fh.write(ENTRY)
     os.chmod(path, 0o644)
     print(ENTRY)
 
