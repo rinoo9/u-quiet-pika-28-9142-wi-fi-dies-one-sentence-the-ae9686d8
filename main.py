@@ -2,9 +2,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "When our Wi-Fi died at 8:47, Dad restarted the router three times, "
-    "Mom blamed my $40 game download, and Grandma finally confessed her "
-    "'two-minute weather check' had quietly spent $63 and two hours on bingo in the kitchen all along."
+    "Our Wi-Fi backup plan is Dad reading the router manual aloud like a "
+    "bedtime story, Mom rationing her $40 phone hotspot by the minute, and "
+    "Grandma dealing bingo cards until the neighbours' network reappears out of pity for us all."
 )
 
 
